@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://runapi.ai/favicon.ico" alt="RunAPI Logo" /> [RunAPI](https://github.com/runapi-ai/mcp)<sup><sup>⭐</sup></sup> - 130+ AI models for image, video, music, audio, and LLM generation from 18 providers through a single MCP server. Works with Claude Code, Cursor, and Codex. Free catalog tools, `npx @runapi.ai/mcp`.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
